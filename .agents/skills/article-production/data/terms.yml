@@ -213,8 +213,7 @@ terms:
     first_article_id: grafana-optimization-v5
     first_telegram_url: https://t.me/homeinprod/20
   - term: CTC
-    definition:
-      Connectionist Temporal Classification — способ обучать распознавание по паре «аудио и текст» без разметки,
+    definition: Connectionist Temporal Classification — способ обучать распознавание по паре «аудио и текст» без разметки,
       где именно звучит каждая буква
     aliases:
       - Connectionist Temporal Classification
@@ -307,3 +306,14 @@ terms:
     first_published_at: null
     first_article_id: null
     first_telegram_url: null
+  - term: SRE
+    definition: "Site Reliability Engineering — «инженерия надёжности»: практики эксплуатации крупных распределённых
+      сервисов, описанные Google в одноимённой книге"
+    aliases:
+      - Google SRE
+      - Site Reliability Engineering
+    status: confirmed
+    first_published_at: null
+    first_article_id: null
+    first_telegram_url: null
+
