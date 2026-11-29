@@ -60,6 +60,11 @@
   (`tests/helpers/hugo.mjs`). Darwin-релизы Hugo поставляются только
   universal `.pkg` (tar.gz нет; `hugo_extended_*` с 0.170 — алиасы тех же
   файлов) — учтено в `tools/hugo-install.mjs`.
+- **Future-dated pages**: `date:` без времени Hugo трактует как полночь UTC;
+  страница с «сегодняшней» датой до полуночи UTC — future-dated и молча не
+  строится (fixture-тесты падают ENOENT, production deploy уходит без статьи).
+  Дату публикации ставить в прошлом (или с явным временем и TZ). Поймано на
+  `investigation-becomes-incident` (2026-11-30, PR #50).
 
 ## Блог и i18n
 

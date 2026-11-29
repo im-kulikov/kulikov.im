@@ -312,8 +312,8 @@ terms:
     aliases:
       - Google SRE
       - Site Reliability Engineering
-    status: confirmed
-    first_published_at: null
-    first_article_id: null
-    first_telegram_url: null
+    status: published
+    first_published_at: 2026-11-29
+    first_article_id: domashnii-prod-editorial
+    first_telegram_url: https://t.me/homeinprod/22
 
